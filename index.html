@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Form</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <form class="contact-form" id="contactForm">
+
+      <h2>Contact Us</h2>
+
+      <div class="row">
+        <div class="input-group">
+          <label>First Name *</label>
+          <input type="text" required>
+        </div>
+
+        <div class="input-group">
+          <label>Last Name *</label>
+          <input type="text" required>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Email Address *</label>
+        <input type="email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Query Type *</label>
+
+        <div class="radio-group">
+          <label class="radio-box">
+            <input type="radio" name="query" required>
+            General Enquiry
+          </label>
+
+          <label class="radio-box">
+            <input type="radio" name="query">
+            Support Request
+          </label>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Message *</label>
+        <textarea required></textarea>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" required>
+        <span>I consent to being contacted by the team *</span>
+      </div>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById("contactForm");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      alert("Formularz został wysłany!");
+      
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
